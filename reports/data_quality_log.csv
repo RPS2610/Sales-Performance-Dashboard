@@ -1,0 +1,11 @@
+issue,rule_applied,rows_affected
+Duplicate rows,Remove completely duplicated records,0
+Missing values,Identify rows containing missing values; do not silently delete them,0
+Order Date format,Convert Order Date into datetime format,0
+Ship Date format,Convert Ship Date into datetime format,0
+Extra spaces in text,Remove leading and trailing spaces from text columns,16
+Postal Code data type,Convert Postal Code from numeric to text,9994
+Negative sales,Identify negative sales values without deleting records,0
+Invalid quantity,Identify zero or negative quantities,0
+Invalid discount,Identify discounts outside the range 0 to 1,0
+Invalid shipping sequence,Identify shipping dates earlier than order dates,0
